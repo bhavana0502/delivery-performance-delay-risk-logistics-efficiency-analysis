@@ -69,5 +69,5 @@ Example:
 pip install pandas numpy matplotlib seaborn scikit-learn
 
 ## Author
-Syed Kaif
+Sherolla Bhavana
 Master's in Data Science
